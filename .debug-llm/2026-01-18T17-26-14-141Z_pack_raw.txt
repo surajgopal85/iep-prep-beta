@@ -1,0 +1,161 @@
+```json
+{
+  "meta": {
+    "version": "1.0",
+    "state": "FL",
+    "meetingType": "annual",
+    "childProfileSummary": "10-year-old with Autism and ADHD; currently receives extra time and separate testing settings. School reports inability to provide special education teacher minutes specified in IEP due to staffing.",
+    "confidenceNotes": "Guidance based on federal IDEA requirements. For Florida-specific timelines, dispute procedures, or legal interpretation, verify with Florida Department of Education, Florida PTI, or a qualified advocate/attorney."
+  },
+  "tone": {
+    "supportiveOpening": "I hear your concern, and you're absolutely right to address this. When a school cannot provide services written into an IEP, that's a serious issue that needs immediate attention and documentation. You're being a strong advocate by preparing to address this calmly and clearly.",
+    "groundingStatement": "Staffing challenges are real, but they don't excuse a school from implementing an IEP as written. If services can't be delivered, the team must problem-solve together, document what's happening, and create a plan to make it right. Your job is to ask clear questions, document everything, and ensure your child gets what the IEP promises."
+  },
+  "rightsSnapshot": {
+    "headline": "Your child has the right to receive all services listed in the IEP—staffing issues do not override this obligation.",
+    "bullets": [
+      "Schools must implement IEPs as written; failure to do so may constitute a denial of FAPE (Free Appropriate Public Education)",
+      "If services cannot be provided, the IEP team should meet to discuss solutions, not simply stop providing services",
+      "Parents can request documentation of service delivery gaps and ask for compensatory services (make-up services) when appropriate",
+      "You have the right to request an IEP meeting at any time to address implementation concerns",
+      "All decisions and discussions should be documented in writing; follow up meetings with your own summary email"
+    ]
+  },
+  "meetingPlan": {
+    "goalsForThisMeeting": [
+      "Get clear, written documentation of exactly which services have not been provided, for how long, and why",
+      "Establish whether the school acknowledges the IEP is not being implemented as written",
+      "Secure a specific action plan with dates for how the school will provide the required special education teacher minutes going forward",
+      "Discuss whether compensatory services are needed to address the gap in service delivery",
+      "Ensure the team understands that staffing issues require problem-solving, not service elimination"
+    ],
+    "proposedAgenda": [
+      "Review current IEP services and confirm what is written regarding special education teacher minutes",
+      "School provides detailed explanation of service delivery gap: what hasn't been provided, since when, and why",
+      "Discussion of child's progress (or lack thereof) during the period when services were reduced",
+      "Team develops specific action plan with timeline for full implementation of IEP services",
+      "Discussion of compensatory services to make up for missed instruction",
+      "Identification of interim supports while staffing issues are resolved",
+      "Documentation: confirm all decisions will be included in Prior Written Notice and meeting notes"
+    ],
+    "questionsToAsk": [
+      {
+        "category": "Service Delivery Documentation",
+        "questions": [
+          "Can you provide written documentation showing exactly how many special education teacher minutes my child has received each week since [start of school year or when shortage began]?",
+          "How long has the school been unable to provide the special education teacher minutes listed in the IEP?",
+          "Are other students with IEPs also not receiving their required services due to this staffing issue?",
+          "Who made the decision to reduce or eliminate these services, and was I notified in writing before this change occurred?"
+        ]
+      },
+      {
+        "category": "Impact on Child",
+        "questions": [
+          "How has the reduction in special education teacher minutes affected my child's progress toward IEP goals?",
+          "What data do you have showing my child's academic and functional performance during the period when services were reduced?",
+          "Is my child making adequate progress without these services, and if so, what evidence supports that?",
+          "What specific skills or goals has my child missed instruction on due to the service gap?"
+        ]
+      },
+      {
+        "category": "Action Plan & Timeline",
+        "questions": [
+          "What is the specific plan, with dates, for providing the full special education teacher minutes listed in the IEP?",
+          "If the staffing issue cannot be resolved immediately, what alternative qualified personnel or service delivery models will the school use to meet the IEP requirements?",
+          "Will the school provide compensatory services to make up for the instruction my child has missed?",
+          "How will the school monitor and document that services are being delivered as written going forward?"
+        ]
+      },
+      {
+        "category": "IEP Team Process",
+        "questions": [
+          "Does the team agree that the current IEP is not being implemented as written? I'd like this stated clearly in the meeting notes.",
+          "If the school cannot provide services as written in the IEP, shouldn't we convene an IEP meeting to revise it rather than simply not providing what's required?",
+          "Will I receive Prior Written Notice explaining why services were not provided and what the school proposes to do about it?",
+          "What is the process if the school continues to be unable to provide the services listed in the IEP?"
+        ]
+      }
+    ],
+    "whatToBring": [
+      "Current IEP with services page highlighted, showing the special education teacher minutes specified",
+      "Any written communication from the school about staffing issues or service changes",
+      "Your own notes or log documenting when you first learned services weren't being provided",
+      "Notebook for detailed meeting notes, including who says what",
+      "List of your prepared questions (the ones above)",
+      "Any work samples or teacher communications showing your child's current performance"
+    ]
+  },
+  "requestsToConsider": {
+    "servicesSupports": [
+      "Full implementation of special education teacher minutes as written in the current IEP, with a specific start date",
+      "Compensatory services (additional special education teacher time) to make up for the period when services were not provided",
+      "Written service delivery log going forward, provided to you monthly, showing that minutes are being delivered as required",
+      "Interim supports while staffing is resolved: could a qualified paraprofessional provide supervised support, or could services be delivered through a different model (push-in vs. pull-out)?",
+      "Regular progress monitoring (weekly or bi-weekly) to assess whether your child is catching up after the service gap"
+    ],
+    "accommodations": [
+      "Review whether current accommodations (extra time, separate setting) are sufficient given the reduction in direct special education support",
+      "Consider additional accommodations to help bridge the gap while services are being restored: modified assignments, visual supports, organizational aids",
+      "Ensure accommodations are being implemented consistently across all settings and teachers"
+    ],
+    "evaluationsAssessments": [
+      "Request updated progress monitoring data on all IEP goals to assess the impact of reduced services",
+      "If your child has regressed or failed to make expected progress, consider requesting updated assessments to determine current levels of performance",
+      "Ask for classroom observation data or teacher input on how your child is functioning without the full special education support"
+    ],
+    "behaviorSupports": [
+      "If your child's behavior has changed during the period of reduced services, document this and discuss whether a Functional Behavioral Assessment (FBA) is needed",
+      "Consider whether the lack of special education support has affected your child's ability to regulate, focus, or engage appropriately",
+      "Ensure any existing behavior intervention plan is still being implemented consistently"
+    ]
+  },
+  "redFlags": [
+    {
+      "flag": "School says staffing shortages mean they simply cannot provide IEP services and offers no alternative plan or timeline",
+      "whyItMatters": "Staffing challenges do not excuse a school from its obligation to implement an IEP. If services cannot be provided as written, the IEP team must meet to problem-solve, potentially revise the IEP through the proper process, or find alternative ways to deliver services. Simply not providing services is a potential denial of FAPE.",
+      "whatToSay": "I understand staffing is challenging, but my child's IEP is a legally binding document. If the services can't be provided as written, we need a team meeting to discuss alternatives and possibly revise the IEP through the proper process. I'd like a written plan with specific dates for how services will be delivered, and I need Prior Written Notice explaining any proposed changes."
+    },
+    {
+      "flag": "School minimizes the impact, saying your child is 'doing fine' without the services",
+      "whyItMatters": "If your child is truly making adequate progress without the specified services, that's important data—but it should lead to an IEP team discussion about whether the services are still needed, not a unilateral decision to stop providing them. The team should review data together and make decisions collaboratively.",
+      "whatToSay": "I'm glad to hear my child is doing well, but I'd like to see the data that supports that. If the services aren't needed, we should discuss that as a team and potentially revise the IEP. But the decision to change services should be made by the IEP team together, not by the school alone due to staffing. Can we review progress monitoring data and discuss this formally?"
+    },
+    {
+      "flag": "School is vague about when services will resume or provides no documentation of the service gap",
+      "whyItMatters": "Vague promises don't help your child. You need specific dates, a clear plan, and written documentation of what has and hasn't been provided. Without this, there's no accountability and no way to determine if compensatory services are needed.",
+      "whatToSay": "I need specifics to help my child. Can you provide in writing: exactly how many minutes of special education teacher time my child has received each week since [date], when full services will resume, and what the plan is to make up for missed instruction? I'd like this included in the Prior Written Notice and meeting notes so we're all clear on next steps."
+    }
+  ],
+  "documentationToolkit": {
+    "meetingNotesTemplate": "IEP Meeting Notes - [Date]\n\nAttendees: [List everyone present and their roles]\n\nKey Discussion Points:\n- Services in current IEP: [Specify special ed teacher minutes]\n- Service delivery gap: School reported that [specific services] have not been provided since [date] due to [reason]\n- Impact on child: [Note any data shared about progress, regression, or performance]\n- School's proposed action plan: [Specific steps and timeline provided, or note if none given]\n- Compensatory services: [Discussed/not discussed; school's position]\n- My requests: [List what you asked for]\n- Decisions made: [Any agreements or changes]\n- Follow-up needed: [What will happen next and by when]\n\nQuestions I still have: [List any unanswered questions]\n\nNext meeting scheduled: [Date, or note if not scheduled]\n\nNote: I will follow up with an email summarizing this meeting within [2-3 days].",
+    "followUpEmailTemplate": "Subject: Follow-up to [Child's Name] IEP Meeting on [Date]\n\nDear [IEP Team Members],\n\nThank you for meeting with me on [date] to discuss [child's name]'s IEP. I'm writing to summarize my understanding of what was discussed and to confirm next steps.\n\nService Delivery Issue:\nThe team confirmed that [child's name] has not been receiving [specify: X minutes per week of special education teacher support] as written in the IEP since approximately [date/timeframe]. The reason given was [staffing shortage/specific explanation].\n\nImpact on [Child's Name]:\n[Summarize any data or observations shared about your child's progress or performance]\n\nAction Plan Discussed:\n[List specific steps the school said they would take, with dates if provided. If no clear plan was given, state that: 'No specific timeline or action plan was provided during the meeting.']\n\nMy Requests:\n- Written documentation of service delivery showing exactly how many special education teacher minutes [child's name] has received each week since [date]\n- A specific action plan with dates for resuming full IEP services\n- Discussion of compensatory services to address the gap in instruction\n- Prior Written Notice documenting this issue and the school's proposed response\n\nI understand that [summarize any agreements or next steps]. Please confirm that my understanding is correct and provide the requested documentation by [reasonable date, e.g., one week from email].\n\nI remain committed to working collaboratively to ensure [child's name] receives the supports outlined in the IEP. Please let me know if you have questions or if I've misunderstood anything discussed in the meeting.\n\nThank you,\n[Your name]\n[Date]",
+    "serviceTrackingStarter": [
+      "Create a simple log: Week of [date] | Special Ed Teacher Minutes Required per IEP: [X] | Minutes Actually Received: [X] | Notes: [any relevant info]",
+      "Request that the school provide you with a monthly service delivery log showing that IEP services are being provided as written",
+      "Keep copies of all communication about services: emails, notes home, progress reports",
+      "Document any observable changes in your child's performance, behavior, or skills during the period when services were reduced",
+      "Save all IEP documents, Prior Written Notices, and meeting notes in a dedicated folder (physical or digital)",
+      "If services continue to not be provided, note each week in your log and follow up in writing monthly"
+    ]
+  },
+  "boundaries": {
+    "notLegalAdvice": "I'm here to help you prepare and understand the IEP process, but I'm not a lawyer and can't provide legal advice. If the school continues to not implement the IEP, or if you're considering filing a complaint or due process, please consult with a special education attorney or advocate who knows Florida law.",
+    "whenToSeekHelp": [
+      "If the school continues to not provide IEP services after this meeting and provides no clear action plan or timeline",
+      "If you don't receive Prior Written Notice or adequate documentation of the service delivery issue",
+      "If the school retaliates against you or your child for raising these concerns",
+      "If you believe your child has regressed significantly due to lack of services and the school won't discuss compensatory services",
+      "If you need help understanding your options for formal dispute resolution (mediation, state complaint, due process)",
+      "Contact Florida's Parent Training and Information Center (PTI) for free support, or consult a special education attorney or advocate for legal guidance"
+    ]
+  },
+  "nextSteps": [
+    "Attend the annual IEP meeting with your prepared questions and documentation; take detailed notes on who says what",
+    "Request in the meeting that the service delivery issue and all proposed solutions be documented in the Prior Written Notice and meeting notes",
+    "Within 2-3 days after the meeting, send a follow-up email summarizing your understanding of what was discussed and confirming next steps",
+    "Request written documentation showing service delivery for the period in question (how many minutes your child actually received vs. what the IEP requires)",
+    "If the school provides a clear action plan with dates, monitor implementation closely and follow up in writing if deadlines aren't met",
+    "If the school does not provide a satisfactory plan or continues to not implement the IEP, consider requesting another IEP meeting, filing a state complaint, or consulting with an advocate/attorney about your options"
+  ]
+}
+```

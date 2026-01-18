@@ -1,0 +1,38 @@
+```json
+{
+  "concernTags": [
+    "service_delivery_failure",
+    "staffing_issues",
+    "iep_implementation",
+    "compensatory_services",
+    "documentation_concerns",
+    "fape_violation"
+  ],
+  "priorityConcerns": [
+    "School is not implementing the IEP as written—specifically, the special education teacher minutes are not being provided due to staffing shortages",
+    "Lack of service delivery may constitute a denial of FAPE (Free Appropriate Public Education)",
+    "Need to document the gap between what the IEP requires and what is actually being delivered",
+    "Potential need for compensatory services to make up for missed instruction",
+    "Parent needs clear action plan and timeline for full IEP implementation"
+  ],
+  "meetingContextSummary": "This is an annual IEP review for a 10-year-old child with Autism and ADHD currently receiving extra time and separate testing settings. The parent reports that the school has stated they cannot provide the special education teacher minutes specified in the IEP due to staffing limitations. This raises serious concerns about IEP implementation and FAPE. The parent wants guidance on questions to ask and how to document the situation appropriately.",
+  "missingInfo": [
+    "How many special education teacher minutes are specified in the current IEP",
+    "How long services have not been provided as written",
+    "What alternative supports, if any, the school has offered",
+    "Child's current academic and functional performance levels",
+    "Whether the child is making progress toward IEP goals despite reduced services",
+    "What specific staffing issues exist (vacancy, leave, etc.)",
+    "Whether other students are similarly affected"
+  ],
+  "suggestedFocusForThisMeeting": [
+    "Request clear documentation in writing of exactly which services have not been provided, for how long, and why",
+    "Ask the team to state explicitly whether the current IEP is being implemented as written—get this on the record",
+    "Request a specific, dated action plan for how the school will provide the required special education teacher minutes going forward",
+    "Discuss whether compensatory services (make-up services) are needed for the period when services were not delivered",
+    "Ask how the school will ensure IEP implementation moving forward, regardless of staffing challenges",
+    "Document everything: take notes, request a copy of meeting notes, and follow up in writing summarizing what was discussed",
+    "If services cannot be provided as written, the IEP team must meet to revise the IEP—staffing shortages alone do not excuse implementation"
+  ]
+}
+```
